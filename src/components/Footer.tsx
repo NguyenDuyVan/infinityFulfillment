@@ -63,7 +63,7 @@ export default function Footer() {
 
       <div className="border-t border-white/10">
         <div className="mx-auto max-w-7xl px-6 py-6 text-center text-sm text-white/60">
-          © 2018–2026 {site.company}. All Rights Reserved.
+          © 2024–2026 {site.company}. All Rights Reserved.
         </div>
       </div>
     </footer>
